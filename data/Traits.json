@@ -46,8 +46,8 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 500,
-    "RemovePrice": 500,
+    "AddPrice": 150,
+    "RemovePrice": 250,
     "BypassLimit": true,
     "CustomName": false,
     "KarmaTypeForAdding": null,
@@ -1317,7 +1317,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Biotech",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Recluse_0": {
@@ -1336,7 +1336,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Biotech",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Hygienic_2": {
@@ -1355,7 +1355,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Hygienic_1": {
@@ -1374,7 +1374,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Hygienic_-1": {
@@ -1393,7 +1393,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Hygienic_-2": {
@@ -1412,7 +1412,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   }
 }

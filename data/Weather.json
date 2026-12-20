@@ -9,7 +9,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Fog": {
     "DefName": "Fog",
@@ -21,7 +21,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Rain": {
     "DefName": "Rain",
@@ -33,7 +33,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "DryThunderstorm": {
     "DefName": "DryThunderstorm",
@@ -45,7 +45,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "RainyThunderstorm": {
     "DefName": "RainyThunderstorm",
@@ -57,7 +57,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "FoggyRain": {
     "DefName": "FoggyRain",
@@ -69,7 +69,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowHard": {
     "DefName": "SnowHard",
@@ -81,7 +81,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowGentle": {
     "DefName": "SnowGentle",
@@ -93,6 +93,6 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   }
 }
